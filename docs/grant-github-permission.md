@@ -37,7 +37,7 @@ Claude Code からリポジトリへプッシュする際に `403 Resource not a
 **Repository access** セクションで、いずれかを設定します。
 
 - **All repositories**（全リポジトリ）、または
-- **Only select repositories** を選び、対象リポジトリ（例: `t-hirata00/claude-code`）を追加
+- **Only select repositories** を選び、対象リポジトリを追加
 
 **Permissions** に `Contents: Read and write` が含まれていることを確認します。
 権限が更新された場合は GitHub から承認を求められるので承認してください。
